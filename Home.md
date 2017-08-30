@@ -7,6 +7,9 @@ For the zenhub tool account 5 issues are created each explained with its labels 
 A new repository is created in GitHub and all the screenshots that are saved in the documentation are committed using gitdesktop and stored in the GitHub directly.
 
 
+![](https://github.com/VyshnaviPerla/cs5551_vyshnavi_lab-assignments/blob/master/documentation/hospital%20assignment/Hospital%20Management%20(1).png?raw=true)
+
+
 
 
 
