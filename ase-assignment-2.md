@@ -18,3 +18,11 @@
 ![](https://github.com/VyshnaviPerla/cs5551_vyshnavi_lab-assignments/blob/master/lab%202/documentation/screenshots/login%20local%20storage.png?raw=true)
 ### REGISTER LOCAL STORAGE
 ![](https://github.com/VyshnaviPerla/cs5551_vyshnavi_lab-assignments/blob/master/lab%202/documentation/screenshots/registration%20local%20storage.png?raw=true)
+### JSLINT 
+![](https://github.com/VyshnaviPerla/cs5551_vyshnavi_lab-assignments/blob/master/lab%202/documentation/screenshots/JSLINT.png?raw=true)
+### JSLINT CODE QUALITY
+![](https://github.com/VyshnaviPerla/cs5551_vyshnavi_lab-assignments/blob/master/lab%202/documentation/screenshots/JS%20CODE%20QUALITY.png?raw=true)
+### VALIDATION CODE
+![](https://github.com/VyshnaviPerla/cs5551_vyshnavi_lab-assignments/blob/master/lab%202/documentation/screenshots/VALIDATION%20CODE.png?raw=true)
+### LOCAL STORAGE CODE
+![](https://github.com/VyshnaviPerla/cs5551_vyshnavi_lab-assignments/blob/master/lab%202/documentation/screenshots/LOCAL%20STORAGE%20CODE.png?raw=true)
