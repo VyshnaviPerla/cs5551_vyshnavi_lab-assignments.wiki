@@ -25,6 +25,9 @@ CLICK THE REGISTER BUTTON WHICH WILL NOW LEAD YOU TO LOGIN PAGE
 GIVE THE USERNAME AND PASSWORD THAT YOU HAVE REGISTERED IN LOGIN PAGE THE HIT THE LOGIN BUTTON.
 ![](https://github.com/VyshnaviPerla/cs5551_vyshnavi_lab-assignments/blob/master/LAB%203/documentation/LOGIN%20WORK.png?raw=true)
 
+## YOUTUBE AND TRANSLATE WEBPAGE
+![](https://github.com/VyshnaviPerla/cs5551_vyshnavi_lab-assignments/blob/master/LAB%203/documentation/YOUTUBE%20WP.png?raw=true)
+
 ## LOCAL STORAGE OF USERNAME AND PASSWORD
 ![](https://github.com/VyshnaviPerla/cs5551_vyshnavi_lab-assignments/blob/master/LAB%203/documentation/LOCAL%20STORAGE.png?raw=true)
 
