@@ -1,6 +1,6 @@
-By using the UCLASIFY API this application works as follows:
-Any word can be converted into the topics realated to the word.
-The relation to the word and topic are given in percentage.
+## By using the UCLASIFY API this application works as follows:
+## Any word can be converted into the topics realated to the word.
+## The relation to the word and topic are given in percentage.
 
 # WIREFRAMES
 
