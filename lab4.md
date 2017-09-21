@@ -15,7 +15,7 @@
 ![](https://github.com/VyshnaviPerla/cs5551_vyshnavi_lab-assignments/blob/master/lab4/documentation/login%20(3).png?raw=true)
 
 ## 2.LOGIN VALIDATION
-![](https://github.com/VyshnaviPerla/cs5551_vyshnavi_lab-assignments/blob/master/lab4/documentation/valid%20details.png?raw=true)
+![](https://github.com/VyshnaviPerla/cs5551_vyshnavi_lab-assignments/blob/master/lab4/documentation/valid%20det%20L.PNG?raw=true)
 
 ## 3.REGISTER PAGE
 ![](https://github.com/VyshnaviPerla/cs5551_vyshnavi_lab-assignments/blob/master/lab4/documentation/register.png?raw=true)
