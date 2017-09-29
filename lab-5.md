@@ -20,3 +20,8 @@
 
 ## PRODUCT - NEAR BY STORES
 ![](https://github.com/VyshnaviPerla/cs5551_vyshnavi_lab-assignments/blob/master/LAB%205/documentation/Screenshot_20170928-214327.png?raw=true)
+
+## CLARIFY API GENERATION
+![](https://github.com/VyshnaviPerla/cs5551_vyshnavi_lab-assignments/blob/master/LAB%205/documentation/Screenshot%20(149).png?raw=true)
+
+![](https://github.com/VyshnaviPerla/cs5551_vyshnavi_lab-assignments/blob/master/LAB%205/documentation/Screenshot%20(148).png?raw=true)
