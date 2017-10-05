@@ -1,4 +1,5 @@
-Create an ionic application with a Home page having Mashup of at least Two Web Services(refer to the web services from the following link). One of them should be from the list of knowledge services and they should bedifferentfrom the two services you used in your Lab 3 assignment. Application should have good UI/UX.
+**Create an ionic application with a Home page having Mashup of at least Two Web Services.**
+
 # WEB PAGES
 ## 1.HOME PAGE
  ![](https://github.com/VyshnaviPerla/cs5551_vyshnavi_lab-assignments/blob/master/LAB%206/DOCUMENTATION/HOME%20WB.png?raw=true)
