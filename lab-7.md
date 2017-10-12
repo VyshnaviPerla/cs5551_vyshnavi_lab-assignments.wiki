@@ -12,7 +12,7 @@
 ![](https://github.com/VyshnaviPerla/cs5551_vyshnavi_lab-assignments/blob/master/lab%207/documentation/dateplug.PNG?raw=true)
 
 ## 4.REGISTER DETAILS:
-![](https://github.com/VyshnaviPerla/cs5551_vyshnavi_lab-assignments/blob/master/lab%207/documentation/dateplug.PNG?raw=true)
+![](https://github.com/VyshnaviPerla/cs5551_vyshnavi_lab-assignments/blob/master/lab%207/documentation/REGDA.PNG?raw=true)
 
 ## 5.LOGIN AGAIN WITH DETAILS:
 ![](https://github.com/VyshnaviPerla/cs5551_vyshnavi_lab-assignments/blob/master/lab%207/documentation/logindetA.PNG?raw=true)
