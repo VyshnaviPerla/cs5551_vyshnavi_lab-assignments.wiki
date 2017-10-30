@@ -7,7 +7,9 @@
 
 # 2.Use this REST services and create Web Application which should have following features:Page display the details according to selected use case Provide options for update or delete.
 
-###![](https://github.com/VyshnaviPerla/cs5551_vyshnavi_lab-assignments/blob/master/LAB%209/documentation/Screenshot%20(234).png?raw=true)
+###1.MAIN PAGE FOR TGIFF:
+#### GIVE THE CUISINE TO BE SEARCHED IN FIND AND PLACE IN NEAR TEXT SEARCH BOXES.
+![](https://github.com/VyshnaviPerla/cs5551_vyshnavi_lab-assignments/blob/master/LAB%209/documentation/Screenshot%20(234).png?raw=true)
 
 ###![](https://github.com/VyshnaviPerla/cs5551_vyshnavi_lab-assignments/blob/master/LAB%209/documentation/Screenshot%20(235).png?raw=true)
 
