@@ -15,4 +15,8 @@
 
 ###![](https://github.com/VyshnaviPerla/cs5551_vyshnavi_lab-assignments/blob/master/LAB%209/documentation/Screenshot%20(228).png?raw=true)
 
-![](https://github.com/VyshnaviPerla/cs5551_vyshnavi_lab-assignments/blob/master/LAB%209/documentation/Screenshot%20(237).png?raw=true)
+###![](https://github.com/VyshnaviPerla/cs5551_vyshnavi_lab-assignments/blob/master/LAB%209/documentation/Screenshot%20(237).png?raw=true)
+
+###![](https://github.com/VyshnaviPerla/cs5551_vyshnavi_lab-assignments/blob/master/LAB%209/documentation/db-2.PNG?raw=true)
+
+###![](https://github.com/VyshnaviPerla/cs5551_vyshnavi_lab-assignments/blob/master/LAB%209/documentation/DB%20screen%201.png?raw=true)
