@@ -22,8 +22,11 @@
 ### 4.USER CREATION ID AND PASSWORD:
 ![](https://github.com/VyshnaviPerla/cs5551_vyshnavi_lab-assignments/blob/master/LAB%209/documentation/Screenshot%20(228).png?raw=true)
 
-###![](https://github.com/VyshnaviPerla/cs5551_vyshnavi_lab-assignments/blob/master/LAB%209/documentation/Screenshot%20(237).png?raw=true)
+### 5.UPDATE IN CODE THE USER CREDENTIALS:
+![](https://github.com/VyshnaviPerla/cs5551_vyshnavi_lab-assignments/blob/master/LAB%209/documentation/Screenshot%20(237).png?raw=true)
 
-###![](https://github.com/VyshnaviPerla/cs5551_vyshnavi_lab-assignments/blob/master/LAB%209/documentation/db-2.PNG?raw=true)
+### 6.MONGO DB SCREENSHOT 1:
+![](https://github.com/VyshnaviPerla/cs5551_vyshnavi_lab-assignments/blob/master/LAB%209/documentation/db-2.PNG?raw=true)
 
-###![](https://github.com/VyshnaviPerla/cs5551_vyshnavi_lab-assignments/blob/master/LAB%209/documentation/DB%20screen%201.png?raw=true)
+### 7.MONGO DB SCREENSHOT 2:
+![](https://github.com/VyshnaviPerla/cs5551_vyshnavi_lab-assignments/blob/master/LAB%209/documentation/DB%20screen%201.png?raw=true)
