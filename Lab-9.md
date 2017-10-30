@@ -7,11 +7,14 @@
 
 # 2.Use this REST services and create Web Application which should have following features:Page display the details according to selected use case Provide options for update or delete.
 
-###1.MAIN PAGE FOR TGIFF:
+### 1.MAIN PAGE FOR TGIFF(THE GREAT INTERNATIONAL FOOD FINDER):
 #### GIVE THE CUISINE TO BE SEARCHED IN FIND AND PLACE IN NEAR TEXT SEARCH BOXES.
 ![](https://github.com/VyshnaviPerla/cs5551_vyshnavi_lab-assignments/blob/master/LAB%209/documentation/Screenshot%20(234).png?raw=true)
 
-###![](https://github.com/VyshnaviPerla/cs5551_vyshnavi_lab-assignments/blob/master/LAB%209/documentation/Screenshot%20(235).png?raw=true)
+### 2.SEARCH DETAILS:
+#### INDIAN CUISINE IS GIVEN AND SEARCHED FOR DETROIT LOCATION AND THE LIST OF PLACES IS GIVEN.
+#### YOU CAN ALSO ADD AND DELETE THE PLACE LIST USING MONGO DB.
+![](https://github.com/VyshnaviPerla/cs5551_vyshnavi_lab-assignments/blob/master/LAB%209/documentation/Screenshot%20(235).png?raw=true)
 
 ###![](https://github.com/VyshnaviPerla/cs5551_vyshnavi_lab-assignments/blob/master/LAB%209/documentation/Screenshot%20(227).png?raw=true)
 
