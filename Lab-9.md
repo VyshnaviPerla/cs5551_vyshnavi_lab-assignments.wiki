@@ -16,9 +16,11 @@
 #### YOU CAN ALSO ADD AND DELETE THE PLACE LIST USING MONGO DB.
 ![](https://github.com/VyshnaviPerla/cs5551_vyshnavi_lab-assignments/blob/master/LAB%209/documentation/Screenshot%20(235).png?raw=true)
 
-###![](https://github.com/VyshnaviPerla/cs5551_vyshnavi_lab-assignments/blob/master/LAB%209/documentation/Screenshot%20(227).png?raw=true)
+### 3.COLLECTION NAME IS GIVEN IN MONGO DB:
+![](https://github.com/VyshnaviPerla/cs5551_vyshnavi_lab-assignments/blob/master/LAB%209/documentation/Screenshot%20(227).png?raw=true)
 
-###![](https://github.com/VyshnaviPerla/cs5551_vyshnavi_lab-assignments/blob/master/LAB%209/documentation/Screenshot%20(228).png?raw=true)
+### 4.USER CREATION ID AND PASSWORD:
+![](https://github.com/VyshnaviPerla/cs5551_vyshnavi_lab-assignments/blob/master/LAB%209/documentation/Screenshot%20(228).png?raw=true)
 
 ###![](https://github.com/VyshnaviPerla/cs5551_vyshnavi_lab-assignments/blob/master/LAB%209/documentation/Screenshot%20(237).png?raw=true)
 
