@@ -15,3 +15,12 @@
 
 ### 5.TRANSLATION IN FRENCH:
 ![](https://github.com/VyshnaviPerla/cs5551_vyshnavi_lab-assignments/blob/master/LAB%2010/DOCUMENTATION/Screenshot%20(249).png?raw=true)
+
+# Create a NodeJS mash up application and deploy on Heroku platform:
+
+## HEROKU DEPLOYMENT:
+### ![](https://github.com/VyshnaviPerla/cs5551_vyshnavi_lab-assignments/blob/master/LAB%2010/DOCUMENTATION/Screenshot%20(238).png?raw=true)
+
+### ![](https://github.com/VyshnaviPerla/cs5551_vyshnavi_lab-assignments/blob/master/LAB%2010/DOCUMENTATION/Screenshot%20(239).png?raw=true)
+
+### ![](https://github.com/VyshnaviPerla/cs5551_vyshnavi_lab-assignments/blob/master/LAB%2010/DOCUMENTATION/Screenshot%20(241).png?raw=true)
